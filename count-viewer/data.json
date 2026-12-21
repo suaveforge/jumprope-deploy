@@ -1,7 +1,7 @@
 {
   "schemaVersion": 7,
-  "generatedAtUtc": "2026-12-21T09:21:07.597Z",
-  "corpusSnapshotUtc": "2026-12-21T08:45:38.581169+00:00",
+  "generatedAtUtc": "2026-12-21T19:16:42.396Z",
+  "corpusSnapshotUtc": "2026-12-21T18:45:44.756496+00:00",
   "source": "server123:/home/jumprope-research/corpus-registry + discovery candidate registries",
   "refreshPolicy": "relevant main pushes sync immediately; hourly fallback; viewer polls published data",
   "stats": {
