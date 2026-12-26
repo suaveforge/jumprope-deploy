@@ -1,12 +1,12 @@
 {
   "schemaVersion": 7,
-  "generatedAtUtc": "2026-12-26T01:24:58.002Z",
-  "corpusSnapshotUtc": "2026-12-26T00:48:05.336276+00:00",
+  "generatedAtUtc": "2026-12-26T08:49:41.178Z",
+  "corpusSnapshotUtc": "2026-12-26T08:48:09.050035+00:00",
   "source": "server123:/home/jumprope-research/corpus-registry + discovery candidate registries",
   "refreshPolicy": "relevant main pushes sync immediately; hourly fallback; viewer polls published data",
   "stats": {
-    "discoveredSourceRecords": 2778,
-    "youtubeSourceRecords": 2773,
+    "discoveredSourceRecords": 2784,
+    "youtubeSourceRecords": 2779,
     "openMediaSourceRecords": 5,
     "viewerRows": 2835,
     "canonicalTotal": 15,
